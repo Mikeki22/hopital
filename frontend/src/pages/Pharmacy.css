@@ -1,0 +1,11 @@
+.stock-bad { color: #b91c1c; font-weight: 600; }
+.pay-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+.pay-box .total { font-size: 22px; font-weight: 700; }
+.pay-box select { min-width: 200px; }

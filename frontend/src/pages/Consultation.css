@@ -1,0 +1,43 @@
+.patient-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.patient-head h2 { margin: 0; }
+
+.vitals-summary {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  font-size: 14px;
+}
+.vitals-summary span {
+  background: #f1f5f9;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.add-item {
+  display: grid;
+  grid-template-columns: 150px 1.5fr 80px 1.5fr auto;
+  gap: 8px;
+  align-items: end;
+}
+.add-item label { margin-top: 0; }
+
+.total-row { text-align: right; font-weight: 700; margin-top: 12px; }
+
+.consult-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+  .add-item { grid-template-columns: 1fr 1fr; }
+}

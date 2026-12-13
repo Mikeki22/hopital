@@ -1,0 +1,96 @@
+.visit-section + .visit-section { margin-top: 24px; }
+.visit-section h2 { margin-bottom: 12px; }
+
+.success {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.patient-results {
+  margin-top: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.patient-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.patient-result:last-child { border-bottom: 0; }
+.link-button {
+  background: none;
+  color: #0d9488;
+  padding: 0;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.selected-patient {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  background: #ecfeff;
+  border: 1px solid #a5f3fc;
+  border-radius: 8px;
+}
+.alert-warning {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #fef3c7;
+  color: #92400e;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.info-box {
+  margin-top: 8px;
+  padding: 10px 12px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.vitals-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0 12px;
+}
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+}
+textarea:focus { outline: 2px solid #0d9488; border-color: transparent; }
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge.wait { background: #fef3c7; color: #92400e; }
+.badge.progress { background: #dbeafe; color: #1e40af; }
+.badge.pharmacy { background: #ede9fe; color: #5b21b6; }
+.badge.done { background: #dcfce7; color: #166534; }
+.badge.cancel { background: #e2e8f0; color: #475569; }
+
+td.wrap { white-space: normal; min-width: 160px; }
+
+@media (max-width: 600px) {
+  .vitals-grid { grid-template-columns: 1fr 1fr; }
+}
